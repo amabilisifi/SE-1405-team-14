@@ -4,10 +4,10 @@
 
 | بخش | فایل‌ها |
 | --- | --- |
-| پیش‌بینی و مصاحبه | [پیش‌بینی اولیه](phase2/predictions/phase2-pre.md)، [مقایسه نهایی](phase2/predictions/phase2-post.md)، [مدیر تغذیه](phase2/transcripts/customer.txt)، [پیمانکار](phase2/transcripts/contractor.txt)، [شورای صنفی](phase2/transcripts/council.txt) |
-| مشخصات و ردیابی | [پیش‌نویس ثابت](phase2/srs-draft.md)، [مشخصات نهایی](phase2/srs.md)، [ردیابی سطرهای مصاحبه](phase2/traceability.csv) |
-| بررسی و تصمیم | [آزمون مشخصات](phase2/spec-test.md)، [تحلیل CR-01](phase2/ccb-cr01.md)، [اولویت انتشار اول](phase2/decision.md)، [گزارش تعامل](phase2/ai-log.md) |
-| شواهد | [بازرسی پیش‌نویس مدل](phase2/evidence/draft-inspection.md)، [درخواست پیش‌نویس](phase2/evidence/deepseek-srs-request.txt)، [پاسخ خام SRS](phase2/evidence/deepseek-srs-raw.md)، [گفتگوی آزمون](phase2/evidence/deepseek-spec-test.md) |
+| پیش‌بینی و مصاحبه | [پیش‌بینی اولیه](predictions/phase2-pre.md)، [مقایسه نهایی](predictions/phase2-post.md)، [مدیر تغذیه](transcripts/customer.txt)، [پیمانکار](transcripts/contractor.txt)، [شورای صنفی](transcripts/council.txt) |
+| مشخصات و ردیابی | [پیش‌نویس ثابت](srs-draft.md)، [مشخصات نهایی](srs.md)، [ردیابی سطرهای مصاحبه](traceability.csv) |
+| بررسی و تصمیم | [آزمون مشخصات](spec-test.md)، [تحلیل CR-01](ccb-cr01.md)، [اولویت انتشار اول](decision.md)، [بازرسی تیم ۱۳](inspection-of-team-13.md)، [گزارش تعامل](ai-log.md) |
+| شواهد | [بازرسی پیش‌نویس مدل](evidence/draft-inspection.md)، [درخواست پیش‌نویس](evidence/deepseek-srs-request.txt)، [پاسخ خام SRS](evidence/deepseek-srs-raw.md)، [گفتگوی آزمون](evidence/deepseek-spec-test.md) |
 
 مصاحبه‌ها در سه گفتگوی مستقل DeepSeek انجام شدند. هر رونوشت متن نقش، پرسش‌ها، پاسخ‌ها و پیام‌های خطای سرویس را به ترتیب واقعی دارد. شماره سطرهای `traceability.csv` به پاسخ‌ها در همین رونوشت‌ها اشاره می‌کنند. برای قیود کارت، مقدار `card` به کار رفته است. US-10 از امکان ثبت و لغو رزرو به دست آمده و یک نیاز مشتق‌شده است.
 
